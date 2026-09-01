@@ -15,11 +15,11 @@ int main()
     {
         if (str[i] != str[length - i - 1])
         {
-            printf("the given string  is not a palindrome.\n", str);
+            printf("the given string  is not a palindrome.\n");
             return 0;
         }
     }
-    printf("the given string  is a palindrome.\n", str);
+    printf("the given string  is a palindrome.\n");
     
     return 0;
 }
